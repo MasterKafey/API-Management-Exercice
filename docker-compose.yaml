@@ -1,0 +1,10 @@
+services:
+    database.api-gateway:
+        image: mariadb:11
+        container_name: database.api-gateway
+        volumes:
+            - ./volumes/database:/var/lib/mysql
+        ports:
+            - "3306:3306"
+        environment:
+            MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: true
